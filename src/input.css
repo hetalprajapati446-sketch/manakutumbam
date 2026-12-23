@@ -1,23 +1,246 @@
 @import "tailwindcss";
 
-/* Local Font */
+/* Local Arimo variable font: retain the existing assets/fonts/Arimo.ttf. */
 @font-face {
     font-family: "Arimo";
     src: url("../assets/fonts/Arimo.ttf") format("truetype");
-    font-weight: 400 700;
     font-style: normal;
+    font-weight: 400 700;
     font-display: swap;
 }
 
-/* Tailwind Theme */
 @theme {
     --font-helvetica: "Arimo", Arial, sans-serif;
     --font-sans: "Arimo", Arial, sans-serif;
 }
 
-/* Global Font */
 @layer base {
-    body {
-        @apply font-helvetica;
+    html, body {
+        font-family: var(--font-sans);
+    }
+    button, input, textarea, select {
+        font-family: inherit;
+    }
+}
+
+/* ManaKutumbam | Premium Motion
+   No CDN, external scripts, or animation library required. */
+:root {
+    --mk-maroon: #3E0D14;
+    --mk-gold: #C9AD65;
+    --mk-cream: #F7F0E1;
+    --mk-ease: cubic-bezier(.2, .75, .25, 1);
+    --mk-shadow: 0 8px 22px rgba(62, 13, 20, .12);
+}
+
+/* Animate only visible sections. Switching routes removes display:none,
+   which restarts the entrance animation without changing navigation logic. */
+@keyframes mk-enter {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+:is(#home-sidebar, #home-content, #chat-contacts, #chat-content,
+    #connect-content, #notification-content, #membership-content,
+    #right-sidebar):not(.hidden) {
+    animation: mk-enter 320ms var(--mk-ease);
+}
+
+/* Navigation underline: preserves aria-current set by the original JS. */
+#main-navigation a {
+    position: relative;
+    padding: .25rem 0 .375rem;
+    outline-offset: 4px;
+    transition: color 180ms ease;
+}
+#main-navigation a::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--mk-maroon);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 240ms var(--mk-ease);
+}
+#main-navigation a[aria-current="page"]::after,
+#main-navigation a:focus-visible::after {
+    transform: scaleX(1);
+}
+#main-navigation a[aria-current="page"] {
+    color: var(--mk-maroon);
+}
+
+/* Keep the small horizontally scrolling cards inside their own container.
+   Extra room for movement is offset by equal negative margins. */
+:is(#recommended-matches, #nearby-matches, #new-members) {
+    padding-block: 5px;
+    margin-block: -5px;
+    overscroll-behavior-inline: contain;
+}
+.mk-profile-card, .mk-plan-card {
+    transition: transform 250ms var(--mk-ease),
+                box-shadow 250ms var(--mk-ease);
+    box-shadow: 0 0 0 1px rgba(62, 13, 20, .045);
+}
+.mk-profile-card > .relative {
+    overflow: hidden;
+}
+.mk-profile-card img {
+    transition: transform 380ms var(--mk-ease);
+}
+
+/* All buttons retain their original colour and action.
+   Give interactive controls a clear keyboard focus state. */
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+button {
+    cursor: pointer;
+    transition: background-color 200ms ease, color 200ms ease,
+                box-shadow 200ms ease, border-color 200ms ease,
+                transform 200ms var(--mk-ease);
+}
+button:disabled {
+    cursor: not-allowed;
+}
+:where(button, a, summary, input):focus-visible {
+    outline: 2px solid var(--mk-gold);
+    outline-offset: 3px;
+}
+input {
+    transition: box-shadow 180ms ease;
+}
+div:has(> input:focus-visible) {
+    box-shadow: 0 0 0 2px rgba(201, 173, 101, .35);
+}
+div:has(> input:focus-visible) > input {
+    outline: none;
+}
+button:not(:disabled):active {
+    transform: scale(.97);
+}
+
+/* A single heart pulse on selection, not a continuous animation. */
+@keyframes mk-heart {
+    0%, 100% { transform: scale(1); }
+    45% { transform: scale(1.22); }
+}
+button[aria-label="Add to favourites"][aria-pressed="true"] {
+    color: var(--mk-maroon);
+    animation: mk-heart 300ms var(--mk-ease);
+}
+
+#contact-list > button,
+#notification-list > article {
+    transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+#connection-tabs > button {
+    transition: color 180ms ease, border-color 180ms ease,
+                background-color 180ms ease;
+}
+
+/* Premium membership cards keep their specified cream/maroon colours. */
+.mk-plan-card {
+    position: relative;
+}
+.mk-plan-card [data-plan]:focus-visible {
+    outline-offset: 4px;
+}
+.mk-plan-card:focus-within {
+    box-shadow: 0 0 0 2px var(--mk-gold), var(--mk-shadow);
+}
+
+/* Reward tag: a restrained gold sheen, only on hover/focus of the navbar. */
+.mk-reward {
+    position: relative;
+    overflow: hidden;
+}
+.mk-reward::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 20%,
+                rgba(255, 255, 255, .8) 50%, transparent 80%);
+    transform: translateX(-120%);
+    transition: transform 650ms var(--mk-ease);
+}
+
+@keyframes mk-progress-fill {
+    from { transform: scaleX(0); }
+    to   { transform: scaleX(1); }
+}
+.mk-progress {
+    transform-origin: left center;
+    animation: mk-progress-fill 700ms var(--mk-ease);
+}
+
+/* Hover only when a real pointing device supports it.
+   This avoids 'sticky hover' states on phones and tablets. */
+@media (hover: hover) and (pointer: fine) {
+    #main-navigation a:hover {
+        color: var(--mk-maroon);
+    }
+    #main-navigation a:hover::after {
+        transform: scaleX(1);
+    }
+    .mk-profile-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--mk-shadow);
+    }
+    .mk-profile-card:hover img {
+        transform: scale(1.035);
+    }
+    .mk-profile-card button:not(:disabled):hover {
+        box-shadow: 0 3px 10px rgba(62, 13, 20, .13);
+    }
+    .mk-profile-card button[aria-label="Add to favourites"]:hover {
+        transform: scale(1.12);
+    }
+    #contact-list > button:hover,
+    #notification-list > article:hover {
+        background-color: #EDE0C2;
+        box-shadow: inset 2px 0 var(--mk-gold);
+    }
+    #connection-tabs > button:hover {
+        background-color: rgba(201, 173, 101, .12);
+    }
+    .mk-plan-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 0 1px var(--mk-gold), var(--mk-shadow);
+    }
+    .mk-plan-card [data-plan]:hover {
+        background: var(--mk-maroon);
+        color: white;
+        opacity: 1;
+    }
+    .mk-plan-card [data-plan="Basic"]:hover {
+        background: var(--mk-gold);
+        color: var(--mk-maroon);
+    }
+    nav:hover .mk-reward::after {
+        transform: translateX(120%);
+    }
+}
+
+/* Accessibility: disable ornamental motion, including inherited Tailwind
+   transitions, when visitors request reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+    .mk-profile-card:hover, .mk-profile-card:hover img,
+    .mk-plan-card:hover, button:active,
+    .mk-profile-card button:hover {
+        transform: none !important;
+    }
+    .mk-reward::after {
+        display: none;
     }
 }
