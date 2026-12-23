@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <title>ManaKutumbam | Verified by Families, United by Trust</title>
+
+    <!-- Local Tailwind CSS -->
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-[#FCF8F0]">
+
+    <!-- Navbar -->
+    <nav class="bg-[#3E0D14] text-white px-3 sm:px-6 py-3 sm:py-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-3">
+
+            <!-- Logo -->
+            <a href="#" class="flex items-center">
+                <img
+                    src="assets/images/logo.png"
+                    alt="Website Logo"
+                    class="h-9 sm:h-12 w-auto max-w-[160px] sm:max-w-none object-contain"
+                >
+            </a>
+
+            <!-- Navigation -->
+            <div class="flex items-center gap-2 sm:gap-8 flex-wrap">
+
+                <a href="#about"
+                   class="text-sm font-medium tracking-wide hover:text-[#E8DCC8] transition duration-300 border rounded-full border-white px-3 sm:px-4 py-2">
+                    About Us
+                </a>
+
+                <a href="#help"
+                   class="text-sm font-medium tracking-wide hover:text-[#E8DCC8] transition duration-300 border rounded-full border-white px-3 sm:px-4 py-2">
+                    Help
+                </a>
+
+                <!-- Profile / Membership Button -->
+                <button
+                    type="button"
+                    aria-label="Open membership plans" onclick="location.hash='membership'"
+                    class="group flex items-center gap-2 hover:opacity-80 transition duration-300"
+                >
+                    <span class="w-9 h-9 rounded-full bg-[#F5F0DF] block"></span>
+
+                    <svg
+                        class="w-5 h-5 text-[#F5F0DF] transition-transform duration-300 group-hover:translate-y-1"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                    >
+                        <path
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            stroke-width="1.8"
+                            d="m6 9 6 6 6-6"
+                        />
+                    </svg>
+                </button>
+                <span class="hidden sm:inline-block rounded-full bg-[#FCF8F0] text-[#C9AD65] px-3 py-2 text-xs whitespace-nowrap">70 MP earned</span>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Navigation Section -->
+<section class="bg-[#F7F0E1] border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-4">
+
+        <div class="flex items-center justify-center gap-4 sm:gap-10 flex-wrap">
+
+            <a id="home-tab" href="#home"
+               class="flex flex-col items-center gap-1 text-[#150407] font-semibold">
+                <span class="text-sm">Home</span>
+                <span class="w-8 h-1 bg-[#3E0D14] rounded-full"></span>
+            </a>
+
+            <a id="chat-tab" href="#chat"
+               class="text-sm text-gray-600 hover:text-[#3E0D14] transition">
+                Chat
+            </a>
+
+            <a id="connect-tab" href="#connect"
+               class="text-sm text-gray-600 hover:text-[#3E0D14] transition">
+                My Connect
+            </a>
+
+            <a href="#matches"
+               class="text-sm text-gray-600 hover:text-[#3E0D14] transition">
+                Matches
+            </a>
+
+ <a id="notification-tab" href="#notification"
+               class="text-sm text-gray-600 hover:text-[#3E0D14] transition">
+                Notification
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Main Content Section -->
+<section class="bg-[#FCF8F0] min-h-screen py-4">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6">
+
+        <div class="grid grid-cols-12 gap-3 lg:gap-4 items-start">
+
+            <!-- Left Sidebar Profile -->
+<aside id="home-sidebar" class="col-span-12 md:col-span-4 lg:col-span-3">
+<div class="bg-[#F7F0E1] rounded-lg">
+    <div class=" p-3 text-center">
+
+        <!-- Profile Image -->
+        <div class="flex justify-center mb-4">
+            <img
+                src="assets/images/profile.jpg"
+                alt="Profile Image"
+                class="w-full aspect-[283/258]  object-cover border-4 border-[#F5F0DF] bg-white shadow-sm"
+            >
+        </div>
+
+        <!-- User Name -->
+        <p class="text-[20px] text-left font-normal text-[#3E0D14]">
+            Jagadeesh Yandrapu
+        </p>
+
+        <p class="text-[16px] text-[#150407] text-left font-normal mt-1">
+            24 yrs | UI/UX Designer |
+        </p>
+         <p class="text-[16px] text-[#150407] font-normal text-left mt-1">
+           1234567890
+        </p>
+        <p class="text-xs text-[#150407] mt-1 text-left">
+           A full address is the complete set of location details: street number, street name, unit/apartment (if any), city, state, ZIP/Postal Code, and country.
+        </p>
+<hr class="border-t-2 mt-2 border-[#9A8C7E]">
+        <!-- Profile Progress -->
+        <div class="mt-6 text-left">
+
+            <div class="flex justify-between items-center mb-2">
+                <span class="text-sm font-semibold text-gray-700">
+                    Profile Completion
+                </span>
+
+                <span class="text-sm font-bold text-[#D6B36A]">
+                    85%
+                </span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="w-full bg-gray-200 rounded-full h-2.5 overflow-hidden">
+                <div
+                    class="bg-[#D6B36A] h-2.5 rounded-full"
+                    style="width: 85%">
+                </div>
+            </div>
+
+            <p class="text-xs text-gray-400 mt-2">
+                Complete remaining steps
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="mt-2 bg-[#F7F0E1] rounded-lg  p-[12px] text-center ">
+ <div class="flex justify-between items-center flex-1">
+        <span class="text-sm text-gray-600">Profile Viewers</span>
+        <span class="text-lg font-bold text-[#D6B36A]">35</span>
+    </div>
+    <div class="flex justify-between items-center flex-1">
+        <span class="text-sm text-gray-600">Interests</span>
+        <span class="text-lg font-bold text-[#D6B36A]">15</span>
+    </div>
+</div>
+</aside>
+
+<!-- Center Main Content -->
+<main id="home-content" class="col-span-12 md:col-span-8 lg:col-span-6 min-w-0">
+
+    <!-- Search Bar -->
+    <div class="bg-[#F7F0E1] rounded-lg px-4 py-2">
+
+        <div class="flex items-center gap-3 border border-[#51483B]
+                    rounded-full px-4 py-2">
+
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 class="w-5 h-5 shrink-0"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="1.5">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m16 16 5 5"/>
+            </svg>
+
+            <input type="text"
+                   placeholder="Search connections..."
+                   class="w-full bg-transparent outline-none
+                          text-sm placeholder:text-[#A59B8D]">
+
+        </div>
+
+    </div>
+
+    <!-- All Matches Sections -->
+    <div class="mt-3 bg-[#F7F0E1] rounded-lg p-3 space-y-4">
+
+        <!-- Recommended Matches -->
+        <section>
+
+            <div class="flex items-start justify-between gap-2 mb-3">
+
+                <h2 class="text-base font-medium text-black">
+                    Recommended Matches
+                </h2>
+
+                <a href="#"
+                   class="text-sm text-[#C9AD65] whitespace-nowrap">
+                    View All
+                </a>
+
+            </div>
+
+            <div id="recommended-matches"
+                 class="flex gap-3 overflow-x-auto
+                        [scrollbar-width:none]
+                        [&::-webkit-scrollbar]:hidden">
+            </div>
+
+        </section>
+
+        <!-- Nearby Matches -->
+        <section>
+
+            <div class="flex items-start justify-between gap-2 mb-3">
+
+                <h2 class="text-base font-medium text-black">
+                    Near by vizag
+                </h2>
+
+                <a href="#"
+                   class="text-sm text-[#C9AD65] whitespace-nowrap">
+                    View All
+                </a>
+
+            </div>
+
+            <div id="nearby-matches"
+                 class="flex gap-3 overflow-x-auto
+                        [scrollbar-width:none]
+                        [&::-webkit-scrollbar]:hidden">
+            </div>
+
+        </section>
+
+        <!-- New Members -->
+        <section>
+
+            <div class="flex items-start justify-between gap-2 mb-3">
+
+                <h2 class="text-base font-medium text-black">
+                    New Members who match your Preferences
+                </h2>
+
+                <a href="#"
+                   class="text-sm text-[#C9AD65] whitespace-nowrap">
+                    View All
+                </a>
+
+            </div>
+
+            <div id="new-members"
+                 class="flex gap-3 overflow-x-auto
+                        [scrollbar-width:none]
+                        [&::-webkit-scrollbar]:hidden">
+            </div>
+
+        </section>
+
+        <!-- New Members - Detailed Profiles -->
+        <section class="space-y-4">
+            <h2 class="text-base font-medium text-[#150407]">
+                New Members who match your Preferences
+            </h2>
+
+            <article class="flex flex-col sm:flex-row gap-3 bg-[#FCFAF6] rounded-lg p-3">
+                <div class="relative w-full sm:w-[35%] shrink-0 aspect-[4/3] sm:aspect-auto min-h-[150px] overflow-hidden rounded-sm">
+                    <img src="assets/images/anaya.png" alt="Sohini"
+                         class="absolute inset-0 w-full h-full object-cover">
+                    <button type="button" aria-label="Add to favourites" aria-pressed="false"
+                            onclick="const active = this.getAttribute('aria-pressed') !== 'true'; this.setAttribute('aria-pressed', String(active)); this.classList.toggle('text-[#3E0D14]', active); this.classList.toggle('text-[#DCCDA6]', !active);"
+                            class="absolute top-2 right-2 w-6 h-6 rounded-full bg-[#FFF9E9]/90 flex items-center justify-center text-[#DCCDA6]">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="flex-1 min-w-0 flex flex-col justify-end py-1">
+                    <h3 class="text-base font-medium text-[#150407] mb-2">Sohini .M</h3>
+                    <div class="flex flex-wrap items-center text-xs sm:text-sm text-[#51483B] mb-2">
+                        <span class="pr-2">22 yrs</span>
+                        <span class="border-l border-[#9A8C7E] px-2">5'5"</span>
+                        <span class="border-l border-[#9A8C7E] pl-2">Not Working</span>
+                    </div>
+                    <p class="text-xs leading-tight text-[#6F675D]">
+                        A full address is the complete set of location details: street number,
+                        street name, unit/apartment (if any), city, state, ZIP/Postal Code, and country.
+                    </p>
+                    <button type="button" class="w-full mt-4 py-2 border border-[#A16C76] rounded-full text-sm text-[#3E0D14] hover:bg-[#3E0D14] hover:text-white transition-colors">
+                        Connect Now
+                    </button>
+                </div>
+            </article>
+
+            <article class="flex flex-col sm:flex-row gap-3 bg-[#FCFAF6] rounded-lg p-3">
+                <div class="w-full sm:w-[35%] shrink-0 min-h-[150px] rounded-sm bg-[#EFEEE9] flex flex-col items-center justify-center text-center p-2">
+                    <svg class="w-7 h-7 mb-2 text-[#150407]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="10" width="16" height="12" rx="2"/>
+                        <path d="M8 10V6a4 4 0 0 1 8 0"/>
+                        <circle cx="12" cy="15" r="1.5"/>
+                        <path d="M12 16.5V19"/>
+                    </svg>
+                    <p class="text-[11px] text-[#150407]">Unlock the complete profile</p>
+                    <a href="#membership" class="text-xs text-[#3E0D14] underline mt-1">View the Plans</a>
+                </div>
+                <div class="flex-1 min-w-0 flex flex-col justify-end py-1">
+                    <h3 class="text-base font-medium text-[#150407] mb-2">Sohini .M</h3>
+                    <div class="flex flex-wrap items-center text-xs sm:text-sm text-[#51483B] mb-2">
+                        <span class="pr-2">22 yrs</span>
+                        <span class="border-l border-[#9A8C7E] px-2">5'7"</span>
+                        <span class="border-l border-[#9A8C7E] pl-2">Not Working</span>
+                    </div>
+                    <p class="text-xs leading-tight text-[#6F675D]">
+                        A full address is the complete set of location details: street number,
+                        street name, unit/apartment (if any), city, state, ZIP/Postal Code, and country.
+                    </p>
+                    <button type="button" class="w-full mt-4 py-2 border border-[#A16C76] rounded-full text-sm text-[#3E0D14] hover:bg-[#3E0D14] hover:text-white transition-colors">
+                        Connect Now
+                    </button>
+                </div>
+            </article>
+        </section>
+
+    </div>
+
+</main>
+
+<!-- Chat contacts -->
+<aside id="chat-contacts" class="hidden col-span-12 md:col-span-4 lg:col-span-3 min-w-0 bg-[#F7F0E1] rounded-lg overflow-hidden md:min-h-[580px]">
+    <div id="contact-list"></div>
+</aside>
+<!-- Chat conversation -->
+<section id="chat-content" class="hidden col-span-12 md:col-span-8 lg:col-span-6 min-w-0 space-y-3">
+    <div class="bg-[#F7F0E1] rounded-lg p-3">
+        <div class="flex items-center gap-3 border border-[#51483B] rounded-full px-4 py-2 bg-[#FCFAF6]">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+            <input id="chat-search" aria-label="Search connections" placeholder="Search connections..." class="w-full min-w-0 bg-transparent outline-none text-sm">
+        </div>
+    </div>
+    <div class="bg-[#F7F0E1] rounded-lg overflow-hidden flex flex-col h-[520px] md:h-[580px]">
+        <div id="chat-header" class="bg-[#EDE0C2] flex items-center gap-3 p-3"></div>
+        <div id="chat-messages" aria-live="polite" class="flex-1 min-h-0 overflow-y-auto p-3 space-y-4"></div>
+        <form id="chat-form" class="flex items-center gap-2 p-3">
+            <input id="chat-input" aria-label="Message" autocomplete="off" required class="flex-1 min-w-0 bg-[#FCF8F0] rounded-lg px-3 py-3 text-sm outline-none" placeholder="Write a thoughtful message...">
+            <button class="bg-[#681522] text-white rounded-lg px-3 py-3 flex items-center gap-2 shrink-0" type="submit"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13"/></svg>Send</button>
+        </form>
+    </div>
+</section>
+
+
+<!-- My Connect Page -->
+<section id="connect-content" class="hidden col-span-12 md:col-span-8 md:col-start-3 lg:col-span-6 lg:col-start-4 min-w-0 space-y-3">
+    <div class="bg-[#F7F0E1] rounded-lg px-3 sm:px-4 py-2">
+        <div class="flex items-center gap-3 border border-[#51483B] rounded-full px-4 py-2 bg-[#FCFAF6]">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+            <input id="connect-search" type="search" aria-label="Search connections" placeholder="Search connections..." class="w-full min-w-0 bg-transparent outline-none text-sm placeholder:text-[#A59B8D]">
+        </div>
+    </div>
+    <div class="bg-[#F7F0E1] rounded-lg min-h-[500px] sm:min-h-[600px] overflow-hidden">
+        <header class="px-3 sm:px-4 pt-4">
+            <h2 class="text-lg font-medium text-[#150407]">My Connections</h2>
+            <p class="text-sm text-[#9A8C7E] mt-1">Manage interests received, accepted matches and outgoing requests</p>
+        </header>
+        <div id="connection-tabs" class="flex border-b border-[#9A8C7E] px-2 sm:px-4 mt-2" role="group" aria-label="Connection status"></div>
+        <div id="connection-list" class="p-3 sm:p-4 space-y-3" aria-live="polite"></div>
+    </div>
+</section>
+
+<!-- Notification Page -->
+<section id="notification-content" class="hidden col-span-12 md:col-span-8 lg:col-span-6 min-w-0 space-y-3">
+    <div class="bg-[#F7F0E1] rounded-lg px-3 sm:px-4 py-2">
+        <div class="flex items-center gap-3 border border-[#51483B] rounded-full px-4 py-2">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg>
+            <input id="notification-search" type="search" aria-label="Search notifications" placeholder="Search connections..." class="w-full min-w-0 bg-transparent outline-none text-sm placeholder:text-[#A59B8D]">
+        </div>
+    </div>
+    <div id="notification-list" class="bg-[#F7F0E1] rounded-lg min-h-[500px] sm:min-h-[600px]" aria-live="polite"></div>
+</section>
+
+            <!-- Right Sidebar -->
+<section id="membership-content" class="hidden col-span-12 min-w-0 lg:col-span-9 lg:col-start-2">
+    <div class="bg-[#F7F0E1] rounded-xl p-5 sm:p-6 mb-6">
+        <h1 class="text-lg font-medium">Membership subscription plans</h1>
+        <p class="text-sm text-[#9A8C7E] mt-1">Find the right membership for your journey and unlock exclusive benefits, rewards, and privileges.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 items-stretch">
+        <article class="bg-[#F7F0E1] text-[#51483B] rounded-xl p-4 sm:p-5 flex flex-col min-h-[350px]">
+            <div class="flex justify-between items-center gap-2 mb-4"><span class="text-sm">Free</span></div>
+            <h2 class="text-lg font-medium">Start Your Journey</h2>
+            <p class="text-xs mt-1 min-h-[48px]">Explore ManaKutumbam and earn rewards.</p>
+            <p class="text-xl text-[#3E0D14] mt-2 mb-3">₹0 / free</p>
+            <button type="button" data-plan="Free" class="w-full rounded-full border border-[#A16C76] py-2 text-sm text-[#3E0D14] hover:opacity-75">Continue</button>
+            <ul class="list-disc pl-5 space-y-2 text-sm mt-5"><li>Create your profile</li><li>Earn kutumbam points</li><li>Referral rewards</li><li>Points wallet</li></ul>
+        </article>
+        <article class="bg-[#3E0D14] text-white rounded-xl p-4 sm:p-5 flex flex-col min-h-[350px]">
+            <div class="flex justify-between items-center gap-2 mb-4"><span class="text-sm">Basic</span><span class="rounded-full bg-[#FCF8F0] text-[#8D7646] px-2 py-1 text-[10px]">Popular choice</span></div>
+            <h2 class="text-lg font-medium">More Opportunities</h2>
+            <p class="text-xs mt-1 min-h-[48px]">Enjoy more benefits and membership rewards.</p>
+            <p class="text-xl text-white mt-2 mb-3">₹999 / 3 Months</p>
+            <button type="button" data-plan="Basic" class="w-full rounded-full border border-[#C9ADAD] py-2 text-sm text-white hover:opacity-75">Continue</button>
+            <ul class="list-disc pl-5 space-y-2 text-sm mt-5"><li>All free benefits</li><li>2% purchase reward</li><li>Expanded rewards</li><li>Redeem Kutumbam Points</li></ul>
+        </article>
+        <article class="bg-[#F7F0E1] text-[#51483B] rounded-xl p-4 sm:p-5 flex flex-col min-h-[350px]">
+            <div class="flex justify-between items-center gap-2 mb-4"><span class="text-sm">Elite</span><span class="rounded-full bg-[#FCF8F0] text-[#8D7646] px-2 py-1 text-[10px]">Premium</span></div>
+            <h2 class="text-lg font-medium">Experience More with Elite</h2>
+            <p class="text-xs mt-1 min-h-[48px]">Unlock premium privileges, exclusive rewards and a richer membership experience</p>
+            <p class="text-xl text-[#3E0D14] mt-2 mb-3">₹1,999 / 3 Months</p>
+            <button type="button" data-plan="Elite" class="w-full rounded-full border border-[#A16C76] py-2 text-sm text-[#3E0D14] hover:opacity-75">Continue</button>
+            <ul class="list-disc pl-5 space-y-2 text-sm mt-5"><li>All basic benefits</li><li>3% purchase reward</li><li>All eligible rewards</li><li>Exclusive campaigns</li><li>Premium experiences</li></ul>
+        </article>
+    </div>
+  <!-- <p id="plan-status" role="status" class="mt-4 text-sm text-[#3E0D14]"></p> -->
+</section>
+
+<aside id="right-sidebar" class="col-span-12 lg:col-span-3 min-w-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+
+    <!-- Kutumbam Points -->
+    <div id="points-panel" class="bg-[#F7F0E1] rounded-lg p-4">
+
+        <div class="flex items-center justify-between gap-2">
+
+            <h3 class="text-sm font-medium text-black">
+                Kutumbam Points
+            </h3>
+
+            <span class="text-sm font-medium text-[#C9AD65]
+                         whitespace-nowrap">
+                1,250 Pts
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Relationship Tips -->
+    <div class="bg-[#F7F0E1] rounded-lg p-4">
+
+        <h3 class="text-base font-medium text-black mb-3">
+            Relationship Tips
+        </h3>
+
+        <h4 class="text-sm font-medium text-black mb-2">
+            Lead with curiosity and clarity
+        </h4>
+
+        <p class="text-xs text-[#C9AD65] mb-2">
+            Respectful Communication
+        </p>
+
+        <p class="text-xs leading-relaxed text-[#6F675D]">
+            A thoughtful two-line introduction such as noting a
+            shared love for Carnatic music, BGMI or hometown
+            roots. Shows genuine intent. Give matches
+            respectful space to reply and involve families at a
+            pace comfortable for both sides.
+        </p>
+
+        <a href="#"
+           class="inline-block mt-2 text-xs text-[#3E0D14]
+                  underline">
+            Read More
+        </a>
+
+    </div>
+
+    <!-- Premium Plans -->
+    <div id="plans" class="sm:col-span-2 lg:col-span-1 bg-[#F7F0E1] rounded-lg p-4">
+
+        <p class="text-sm leading-relaxed text-[#6F675D]">
+            Discover more possibilities and connect with
+            compatible matches
+        </p>
+
+        <a href="#membership"
+           class="flex items-center gap-3 mt-3
+                  text-sm font-medium text-black
+                  hover:text-[#3E0D14]">
+
+            <!-- Crown Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 class="w-6 h-6 text-[#C9AD65] shrink-0"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+                <path d="m2 8 5 5 5-8 5 8 5-5-3 11H5L2 8z"/>
+                <path d="M5 22h14"/>
+
+            </svg>
+
+            Explore Premium Plans
+
+        </a>
+
+    </div>
+
+</aside>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="bg-[#3E0D14] text-white text-center py-6">
+        <p class="text-sm text-gray-300">
+            Copyright © 2026 My Website. All Rights Reserved.
+        </p>
+    </footer>
+
+<script>
+
+    // Profile Data
+    const profiles = [
+        {
+            name: "Ananya .R",
+            age: 27,
+            height: "5'5\"",
+            location: "Hyderabad, Telangana",
+            image: "assets/images/anaya.png"
+        },
+        {
+            name: "Meera .N",
+            age: 25,
+            height: "5'4\"",
+            location: "Bengaluru, Karnataka",
+            image: "assets/images/anaya.png"
+        },
+        {
+            name: "Kavya .D",
+            age: 28,
+            height: "5'6\"",
+            location: "Bengaluru, Karnataka",
+            image: "assets/images/anaya.png"
+        }
+    ];
+
+    // Reusable Profile Card
+    function profileCard(profile) {
+
+        return `
+
+            <div class="w-[calc((100%_-_0.75rem)/2)] sm:w-[calc((100%_-_1.5rem)/3)] min-w-[140px] shrink-0
+                        bg-[#F7F4F0] rounded-md overflow-hidden">
+
+                <!-- Profile Image -->
+                <div class="relative">
+
+                    <img src="${profile.image}"
+                         alt="${profile.name}"
+                         class="w-full aspect-[3/2] object-cover">
+
+                    <!-- Favourite Button -->
+                    <button type="button"
+                            aria-label="Add to favourites"
+                            aria-pressed="false" onclick="const active = this.getAttribute('aria-pressed') !== 'true'; this.setAttribute('aria-pressed', String(active)); this.classList.toggle('text-[#3E0D14]', active); this.classList.toggle('text-[#DCCDA6]', !active);"
+                            class="absolute top-2 right-2
+                                   w-6 h-6 rounded-full
+                                   bg-[#FFF9E9]/90
+                                   flex items-center justify-center
+                                   text-[#DCCDA6]">
+
+                        <svg xmlns="http://www.w3.org/2000/svg"
+                             class="w-4 h-4"
+                             viewBox="0 0 24 24"
+                             fill="currentColor">
+
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0
+                                     -7.78 0L12 5.67l-1.06-1.06
+                                     a5.5 5.5 0 0 0-7.78 7.78
+                                     l1.06 1.06L12 21.23
+                                     l7.78-7.78 1.06-1.06
+                                     a5.5 5.5 0 0 0 0-7.78z"/>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <!-- Profile Information -->
+                <div class="p-2">
+
+                    <h3 class="text-sm font-medium text-gray-900">
+                        ${profile.name}
+                    </h3>
+
+                    <div class="flex items-center gap-3
+                                text-xs text-gray-600 mt-1">
+
+                        <span>${profile.age} yrs</span>
+
+                        <span>${profile.height}</span>
+
+                    </div>
+
+                    <p class="text-xs text-gray-600 mt-1 truncate">
+                        ${profile.location}
+                    </p>
+
+                    <button type="button"
+                            class="w-full mt-2 py-2
+                                   border border-[#A16C76]
+                                   rounded-full text-xs
+                                   text-[#3E0D14]
+                                   hover:bg-[#3E0D14]
+                                   hover:text-white
+                                   transition-colors">
+
+                        Connect Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+
+    }
+
+    // Render Profiles
+    function renderProfiles(containerId, profileList) {
+
+        document.getElementById(containerId).innerHTML =
+            profileList.map(profileCard).join('');
+
+    }
+
+    // Render All Three Sections
+    renderProfiles("recommended-matches", profiles);
+
+    renderProfiles("nearby-matches", profiles);
+
+    renderProfiles("new-members", profiles);
+
+
+// Home / Chat navigation and local demo conversations
+const contacts = [
+ {name:'Sravani .M', preview:'They live near jubilee hills check post..', image:'assets/images/anaya.png', messages:[{text:'Namaste karthikeya! thank you for accepting our interest. both my parents and i appreciated how clearly you described your family values.',time:'Yesterday 6:14 PM',own:false},{text:'Namaste sravani! Very glad to connect with you too. I noticed your family is based in hyderabad as well. which part of the city are they in?',time:'Yesterday 7:00 PM',own:true}]},
+ {name:'Divya deshmukh',preview:'Hi jagadeesh yandrapu! yes, i was at...',image:'assets/images/anaya.png',messages:[{text:'Hi jagadeesh yandrapu! yes, i was at...',time:'Yesterday',own:false}]}
+];
+let selected = 0;
+const byId = id => document.getElementById(id);
+const connections = [
+ {id:1,name:'Sohini .M',status:'received'},
+ {id:2,name:'Sravani .M',status:'accepted'},
+ {id:3,name:'Divya deshmukh',status:'sent'}
+];
+let connectionStatus='received';
+function renderConnections(){
+ const tabs=byId('connection-tabs'); tabs.replaceChildren();
+ ['received','accepted','sent'].forEach(status=>{
+  const button=document.createElement('button'); button.type='button';
+  button.className='flex-1 px-1 sm:px-3 py-3 text-xs sm:text-sm border-b-2 '+(status===connectionStatus?'border-[#3E0D14] text-[#3E0D14]':'border-transparent text-[#150407]');
+  button.textContent=status[0].toUpperCase()+status.slice(1)+' ('+connections.filter(c=>c.status===status).length+')';
+  button.setAttribute('aria-pressed',String(status===connectionStatus));
+  button.onclick=()=>{connectionStatus=status;renderConnections();}; tabs.append(button);
+ });
+ const list=byId('connection-list'); list.replaceChildren();
+ const q=byId('connect-search').value.trim().toLowerCase();
+ const filtered=connections.filter(c=>c.status===connectionStatus && c.name.toLowerCase().includes(q));
+ if(!filtered.length){list.textContent='No connections found.';return;}
+ filtered.forEach(c=>{
+  const card=document.createElement('article');
+  card.className='flex flex-col sm:flex-row gap-3 bg-[#FCFAF6] rounded-lg p-2 sm:p-3';
+  card.innerHTML=`<div class="relative w-full sm:w-[35%] shrink-0"><img src="assets/images/anaya.png" alt="" class="w-full aspect-[4/3] sm:aspect-square object-cover rounded-sm"><button type="button" aria-label="Add to favourites" aria-pressed="false" class="absolute top-2 right-2 rounded-full bg-[#FFF9E9] w-6 h-6 text-[#D6B36A]" data-favourite>♡</button></div>
+  <div class="flex-1 min-w-0 flex flex-col justify-end"><h3 class="text-base font-medium text-[#150407]">${c.name}</h3><div class="flex flex-wrap gap-y-1 text-xs sm:text-sm text-[#51483B] mt-2"><span class="pr-2">22 yrs</span><span class="border-l border-[#9A8C7E] px-2">Not Working</span><span class="border-l border-[#9A8C7E] pl-2">1234567890</span></div><p class="text-xs leading-tight text-[#6F675D] mt-2">A full address is the complete set of location details: street number, street name, unit/apartment (if any), city, state, ZIP/Postal Code, and country.</p><div class="flex gap-2 mt-4" data-actions></div></div>`;
+  const fav=card.querySelector('[data-favourite]');fav.onclick=()=>{c.favourite=!c.favourite;fav.textContent=c.favourite?'♥':'♡';fav.setAttribute('aria-pressed',String(!!c.favourite));};if(c.favourite){fav.textContent='♥';fav.setAttribute('aria-pressed','true');}
+  const actions=card.querySelector('[data-actions]');
+  function action(label,fn,outline){const b=document.createElement('button');b.type='button';b.textContent=label;b.className='flex-1 rounded-full py-2 text-sm '+(outline?'border border-[#A16C76] text-[#3E0D14] hover:bg-[#3E0D14] hover:text-white':'text-[#150407] hover:bg-[#F7F0E1]');b.onclick=fn;actions.append(b);}
+  if(c.status==='received'){action('Accept',()=>{c.status='accepted';renderConnections();},true);action('Decline',()=>{c.status='declined';renderConnections();},false);}
+  else if(c.status==='accepted'){action('Chat',()=>{const i=contacts.findIndex(x=>x.name===c.name);if(i>=0)selected=i;else {contacts.push({name:c.name,preview:'',image:'assets/images/anaya.png',messages:[]});selected=contacts.length-1;}location.hash='chat';},true);}
+  else {action('Cancel Request',()=>{c.status='cancelled';renderConnections();},true);}
+  list.append(card);
+ });
+}
+byId('connect-search').addEventListener('input',renderConnections);
+function showPage(){
+ const chat=location.hash==='#chat', connect=location.hash==='#connect', notification=location.hash==='#notification', membership=location.hash==='#membership';
+ byId('membership-content').classList.toggle('hidden',!membership);
+ byId('home-sidebar').classList.toggle('hidden',chat||connect||membership);
+ byId('home-content').classList.toggle('hidden',chat||connect||notification||membership);
+ byId('notification-content').classList.toggle('hidden',!notification);
+ byId('points-panel').classList.toggle('hidden',notification);
+ ['chat-contacts','chat-content'].forEach(id=>byId(id).classList.toggle('hidden',!chat));
+ byId('connect-content').classList.toggle('hidden',!connect);
+ byId('right-sidebar').classList.toggle('hidden',connect||membership);
+ byId('right-sidebar').classList.toggle('grid',!connect&&!membership);
+ [['home-tab',!chat&&!connect&&!notification&&!membership],['chat-tab',chat],['connect-tab',connect],['notification-tab',notification]].forEach(([id,active])=>{
+  byId(id).className='text-sm py-1 border-b-2 '+(active?'border-[#3E0D14] text-[#3E0D14] font-semibold':'border-transparent text-gray-600');
+  if(active)byId(id).setAttribute('aria-current','page');else byId(id).removeAttribute('aria-current');
+ });
+ byId('home-tab').textContent='Home';
+ if(chat)renderChat();if(connect)renderConnections();if(notification)renderNotifications();
+}
+function renderContacts(){
+ const q=byId('chat-search').value.toLowerCase();
+ byId('contact-list').replaceChildren();
+ contacts.forEach((c,i)=>{
+ if(!c.name.toLowerCase().includes(q))return;
+ const b=document.createElement('button'); b.type='button'; b.className='w-full flex items-center gap-2 p-3 text-left border-b border-[#E5DCC8] '+(i===selected?'bg-[#EDE0C2]':'hover:bg-[#EDE0C2]');
+ b.innerHTML='<img class="w-11 h-11 rounded-full object-cover shrink-0" alt="" src="'+c.image+'"><div class="min-w-0"><p class="text-sm font-medium">'+c.name+'</p><p class="text-xs text-[#9A8C7E] truncate">'+c.preview+'</p></div>';
+ b.onclick=()=>{selected=i;renderChat();}; byId('contact-list').append(b);
+ });
+}
+function renderChat(){
+ const c=contacts[selected]; renderContacts();
+ byId('chat-header').innerHTML='<img src="'+c.image+'" alt="" class="w-11 h-11 rounded-full object-cover"><div class="min-w-0"><p class="font-medium">'+c.name+'</p><p class="text-xs text-[#9A8C7E] truncate">'+c.preview+'</p></div>';
+ byId('chat-input').placeholder='Write a thoughtful message to '+c.name.split(' ')[0]+'...';
+ const list=byId('chat-messages');list.replaceChildren();
+ c.messages.forEach(m=>{
+ const row=document.createElement('div');row.className='flex flex-col '+(m.own?'items-end':'items-start');
+ const bubble=document.createElement('p');bubble.className='max-w-[85%] sm:max-w-[65%] bg-[#FCFAF6] border border-[#E5DCC8] rounded-lg px-3 py-2 text-sm break-words';bubble.textContent=m.text;
+ const time=document.createElement('span');time.className='text-xs text-[#9A8C7E] mt-2';time.textContent=m.time;row.append(bubble,time);list.append(row);
+ });list.scrollTop=list.scrollHeight;
+}
+byId('chat-search').addEventListener('input',renderContacts);
+byId('chat-form').addEventListener('submit',e=>{e.preventDefault();const input=byId('chat-input');const text=input.value.trim();if(!text)return;contacts[selected].messages.push({text,own:true,time:new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})});input.value='';renderChat();});
+const notifications = [
+ {title:'New interest received', detail:'Kavya Chowdary (25age, Hyderabad) expresses interest in your profile', time:'4 hours ago', unread:true},
+ {title:'New message from Ananya Sharma', detail:'Ananya replied regarding an introductory call this weekend', time:'Yesterday', unread:true},
+ {title:'Weekly profile activity summary', detail:'46 verified members viewed your profile this week, up 18% from last week', time:'Yesterday', unread:false},
+ {title:'Kutumbam points credited', detail:'You earned +150 kutumbam points for timely, respectful replies', time:'3 days ago', unread:false}
+];
+function renderNotifications(){
+ const list=byId('notification-list'); list.replaceChildren();
+ const q=byId('notification-search').value.trim().toLowerCase();
+ notifications.filter(n=>(n.title+' '+n.detail).toLowerCase().includes(q)).forEach(n=>{
+  const row=document.createElement('article');
+  row.className='relative flex items-start gap-2 px-3 sm:px-4 py-3 border-b border-[#E5DCC8] first:rounded-t-lg '+(n.unread?'bg-[#EDE0C2]':'');
+  const content=document.createElement('div');content.className='flex-1 min-w-0';
+  const heading=document.createElement('h3');heading.className='text-sm sm:text-base font-medium text-[#150407] break-words';heading.textContent=n.title;
+  if(n.unread){const badge=document.createElement('span');badge.className='ml-1 text-[10px] font-normal text-[#801C35]';badge.textContent='Unread';heading.append(badge);}
+  const detail=document.createElement('p');detail.className='text-xs text-[#6F675D] mt-1 break-words';detail.textContent=n.detail;content.append(heading,detail);
+  const side=document.createElement('div');side.className='shrink-0 flex flex-col items-end gap-1';
+  const time=document.createElement('span');time.className='text-[10px] sm:text-xs text-[#6F675D]';time.textContent=n.time;
+  const menu=document.createElement('details');menu.className='relative';
+  menu.innerHTML='<summary aria-label="Notification actions" class="list-none cursor-pointer text-lg px-2 [&::-webkit-details-marker]:hidden">⋮</summary><div class="absolute right-0 top-full z-10 w-36 bg-[#FCFAF6] border border-[#E5DCC8] rounded-lg shadow-sm p-1"></div>';
+  const actions=menu.lastElementChild;
+  function action(label,fn){const b=document.createElement('button');b.type='button';b.className='block w-full text-left text-xs p-2 rounded hover:bg-[#F7F0E1]';b.textContent=label;b.onclick=fn;actions.append(b);}
+  action(n.unread?'Mark as read':'Mark as unread',()=>{n.unread=!n.unread;renderNotifications();});
+  action('Delete',()=>{notifications.splice(notifications.indexOf(n),1);renderNotifications();});
+  side.append(time,menu);row.append(content,side);list.append(row);
+ });
+ if(!list.children.length){const p=document.createElement('p');p.className='p-4 text-sm text-[#6F675D]';p.textContent='No notifications found.';list.append(p);}
+}
+byId('notification-search').addEventListener('input',renderNotifications);
+
+document.querySelectorAll('[data-plan]').forEach(button=>button.addEventListener('click',()=>{
+ byId('plan-status').textContent=button.dataset.plan+' plan selected. This is a demo; checkout is not connected.';
+}));
+window.addEventListener('hashchange',showPage);showPage();
+
+</script>
+
+</body>
+</html>
